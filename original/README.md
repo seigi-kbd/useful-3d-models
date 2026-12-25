@@ -1,7 +1,7 @@
 # オリジナルモデル一覧
 
-自作した 3D モデル（STL / 3MF / STEP）をモデルごとのフォルダに分けて置きます。
+自作した 3D モデル（STL / 3MF / STEP）をモデルごとのフォルダに分けて置いています。
 
-例：
-- `original/<model-name>/model.3mf`
-- `original/<model-name>/README.md`（用途・推奨フィラメント・サポート有無・ライセンス）
+| モデル | 用途 | 備考 |
+|---|---|---|
+| [SKADIS Kimwipes Holder](./skadis-kimwipes-holder/) | IKEA SKÅDIS 用 キムワイプホルダー | 左右2パーツ・サポートなし・嵌め合いテスト用STLあり |

@@ -30,7 +30,7 @@
 
 | モデル名（リンク） | 用途 | 印刷メモ・一言レビュー | 写真 |
 |---|---|---|---|
-| （追加予定） | | | |
+| [Desk Bin Trash _ No supports needed（by Robota / MakerWorld）](https://makerworld.com/ja/models/716663-desk-bin-trash-_-no-supports-needed#profileId-647495) | 机の端に引っ掛けて使うミニゴミ箱（フィラメントゴミ・デスクゴミ用） | 一体造形・サポート不要。実際には引っ掛けたい机の幅を測って、このモデルを Claude に渡し「この机の幅に合うように作り直して」と依頼して自分の机サイズに合わせて使った | — |
 
 ## 工具・メンテナンス
 
